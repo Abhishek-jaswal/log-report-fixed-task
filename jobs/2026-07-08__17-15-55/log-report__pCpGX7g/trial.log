@@ -1,0 +1,18 @@
+Skipping image OS validation for hb__a7767d177f9bc3cae1cdd2d6de388e27: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__pcpgx7g__env --project-directory /home/abhiverse/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpgocikwx2/log-report__pCpGX7g__env-docker-compose-resources.json -f /home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmp94_rc2ap/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-08__17-15-55/log-report__pCpGX7g/artifacts/app/report.json. Return code: 1. Stdout:  log-report__pcpgx7g__env-main-1 Copying log-report__pcpgx7g__env-main-1:/app/report.json to jobs/2026-07-08__17-15-55/log-report__pCpGX7g/artifacts/app/report.json
+Error response from daemon: Could not find the file /app/report.json in container e6993b718342ab067def262ff4c9a98fe360167ac288187d412904113775db96
+. Stderr: None. 
+Trial log-report__pCpGX7g failed: No reward file found at jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.txt or jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.json

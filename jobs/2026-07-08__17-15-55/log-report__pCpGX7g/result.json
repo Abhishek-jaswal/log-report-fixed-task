@@ -1,0 +1,109 @@
+{
+    "id": "81003b12-811a-486b-91e1-b431a6c378d1",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__pCpGX7g",
+    "trial_uri": "file:///home/abhiverse/Downloads/fix-task-broken/log-report/jobs/2026-07-08__17-15-55/log-report__pCpGX7g",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "a74d49ed5c06a7bc529f429e048353be6e5c381b1d43be08b26c0d560cdc69f3",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__pCpGX7g",
+        "trials_dir": "jobs/2026-07-08__17-15-55",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "e073659a-0463-4b9b-909d-fd0078dfda1e"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.txt or jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 353, in run\n    await self._run()\n  File \"/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 105, in _run_verifier\n    self.result.verifier_result = await self._run_shared_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 527, in _run_shared_verifier\n    return await asyncio.wait_for(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/abhiverse/snap/code/247/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 232, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.txt or jobs/2026-07-08__17-15-55/log-report__pCpGX7g/verifier/reward.json\n",
+        "occurred_at": "2026-07-08T17:16:14.102714"
+    },
+    "started_at": "2026-07-08T11:45:55.798501Z",
+    "finished_at": "2026-07-08T11:46:26.718353Z",
+    "environment_setup": {
+        "started_at": "2026-07-08T11:45:55.909882Z",
+        "finished_at": "2026-07-08T11:46:09.489179Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-08T11:46:09.489327Z",
+        "finished_at": "2026-07-08T11:46:09.489551Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-08T11:46:09.489787Z",
+        "finished_at": "2026-07-08T11:46:09.490053Z"
+    },
+    "verifier": {
+        "started_at": "2026-07-08T11:46:11.117551Z",
+        "finished_at": "2026-07-08T11:46:14.096833Z"
+    },
+    "step_results": null
+}
